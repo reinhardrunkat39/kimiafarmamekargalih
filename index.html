@@ -6,91 +6,72 @@
   <title>Kimia Farma Mekargalih</title>
   <meta
     name="description"
-    content="Informasi resmi Apotek Kimia Farma Mekargalih — Instagram, WhatsApp, Email, Telepon, Lokasi, dan Unduh Aplikasi Kimia Farma Mobile."
+    content="Informasi resmi Apotek Kimia Farma Mekargalih — Instagram, WhatsApp, Email, Lokasi, Jam Operasional, dan Unduh Aplikasi Kimia Farma Mobile."
   />
   <link rel="icon" type="image/png" href="logo.PNG" />
 
-  <!-- Tipografi elegan & santai sesuai referensi -->
+  <!-- Tipografi sesuai REFERENSI KF 1 -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Lora:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Ornamen gelombang & daun lembut terinspirasi dari folder referensi -->
+  <!-- Latar gelombang Navy & Oranye sesuai REFERENSI KF 1 -->
   <div class="bg-decor" aria-hidden="true">
-    <!-- Gelombang kiri (pink lembut + biru langit) -->
+    <div class="bg-watermark"></div>
+
+    <!-- Gelombang kiri (Navy #003A76 + Oranye #DD7A16) -->
     <svg class="wave wave-left" viewBox="0 0 260 900" preserveAspectRatio="none">
       <defs>
-        <filter id="softShadowLeft" x="-20%" y="-10%" width="140%" height="120%">
-          <feDropShadow dx="6" dy="0" stdDeviation="10" flood-color="#5a3e36" flood-opacity="0.12" />
+        <filter id="kf1ShadowLeft" x="-20%" y="-10%" width="140%" height="120%">
+          <feDropShadow dx="6" dy="0" stdDeviation="10" flood-color="#001d3d" flood-opacity="0.18" />
         </filter>
       </defs>
       <path
-        d="M0,0 L215,0 C115,150 95,310 155,495 C205,650 225,790 150,900 L0,900 Z"
-        fill="#6FAFCF"
-        filter="url(#softShadowLeft)"
+        d="M0,0 L210,0 C110,165 90,340 160,520 C215,665 215,795 140,900 L0,900 Z"
+        fill="#DD7A16"
+        filter="url(#kf1ShadowLeft)"
       />
       <path
-        d="M0,0 L165,0 C90,155 70,320 118,495 C155,630 165,775 95,900 L0,900 Z"
-        fill="#5DA0C4"
+        d="M0,0 L165,0 C95,180 85,355 132,535 C172,680 155,800 82,900 L0,900 Z"
+        fill="#C96B0E"
         opacity="0.35"
       />
       <path
-        d="M0,0 L132,0 C75,165 48,330 88,505 C120,645 112,785 45,900 L0,900 Z"
-        fill="#F094A1"
-        filter="url(#softShadowLeft)"
+        d="M0,0 L130,0 C68,185 52,360 96,545 C128,685 102,805 32,900 L0,900 Z"
+        fill="#003A76"
+        filter="url(#kf1ShadowLeft)"
       />
     </svg>
 
-    <!-- Gelombang kanan bawah -->
+    <!-- Gelombang kanan bawah (Navy #003A76 + Oranye #DD7A16) -->
     <svg class="wave wave-right" viewBox="0 0 260 720" preserveAspectRatio="none">
       <defs>
-        <filter id="softShadowRight" x="-20%" y="-10%" width="140%" height="120%">
-          <feDropShadow dx="-6" dy="0" stdDeviation="10" flood-color="#5a3e36" flood-opacity="0.12" />
+        <filter id="kf1ShadowRight" x="-20%" y="-10%" width="140%" height="120%">
+          <feDropShadow dx="-6" dy="0" stdDeviation="10" flood-color="#001d3d" flood-opacity="0.18" />
         </filter>
       </defs>
       <path
-        d="M260,110 C150,185 115,320 110,455 C105,570 65,660 5,720 L260,720 Z"
-        fill="#6FAFCF"
-        filter="url(#softShadowRight)"
+        d="M260,95 C150,185 112,330 98,470 C86,585 52,665 0,720 L260,720 Z"
+        fill="#003A76"
+        filter="url(#kf1ShadowRight)"
       />
       <path
-        d="M260,260 C180,340 165,455 125,575 C100,645 75,690 35,720 L260,720 Z"
-        fill="#F094A1"
-        filter="url(#softShadowRight)"
+        d="M260,265 C180,350 152,465 118,580 C95,650 68,690 30,720 L260,720 Z"
+        fill="#DD7A16"
+        filter="url(#kf1ShadowRight)"
       />
-    </svg>
-
-    <!-- Siluet daun tipis (botanical accent) -->
-    <svg class="botanical botanical-top" viewBox="0 0 120 180" fill="none">
-      <path d="M88,8 C65,55 55,110 42,168" stroke="#E4C9B8" stroke-width="1.6" stroke-linecap="round" />
-      <path d="M78,34 C58,28 45,35 38,48 C54,48 68,42 78,34 Z" stroke="#E4C9B8" stroke-width="1.3" />
-      <path d="M72,56 C92,48 104,56 108,70 C92,69 80,64 72,56 Z" stroke="#E4C9B8" stroke-width="1.3" />
-      <path d="M64,84 C42,76 28,85 22,100 C40,99 54,93 64,84 Z" stroke="#E4C9B8" stroke-width="1.3" />
-      <path d="M56,112 C78,105 92,115 95,130 C77,128 65,121 56,112 Z" stroke="#E4C9B8" stroke-width="1.3" />
-    </svg>
-
-    <svg class="botanical botanical-bottom" viewBox="0 0 120 180" fill="none">
-      <path d="M32,172 C55,125 65,70 78,12" stroke="#E4C9B8" stroke-width="1.6" stroke-linecap="round" />
-      <path d="M42,146 C62,152 75,145 82,132 C66,132 52,138 42,146 Z" stroke="#E4C9B8" stroke-width="1.3" />
-      <path d="M48,124 C28,132 16,124 12,110 C28,111 40,116 48,124 Z" stroke="#E4C9B8" stroke-width="1.3" />
-      <path d="M56,96 C78,104 92,95 98,80 C80,81 66,87 56,96 Z" stroke="#E4C9B8" stroke-width="1.3" />
     </svg>
   </div>
 
   <!-- Konten Utama -->
   <main class="page-wrapper">
     <article class="card">
-      <!-- Siluet ornamen farmasi di latar putih kartu -->
-      <div class="card-ornaments" aria-hidden="true">
-        <img src="ornamen.png" alt="" class="card-ornament ornament-top-right" />
-        <img src="ornamen.png" alt="" class="card-ornament ornament-mid-left" />
-        <img src="ornamen.png" alt="" class="card-ornament ornament-bottom-right" />
-      </div>
+      <div class="card-watermark" aria-hidden="true"></div>
 
       <!-- Sampul Apotek -->
       <header class="cover-section">
@@ -102,7 +83,7 @@
           />
         </div>
 
-        <!-- Logo bulat putih seperti pada referensi -->
+        <!-- Logo bulat putih -->
         <div class="logo-badge">
           <img
             src="logo.PNG"
@@ -112,14 +93,15 @@
         </div>
       </header>
 
-      <!-- Nama Apotik -->
+      <!-- Nama Apotik sesuai gaya tipografi REFERENSI KF 1 -->
       <section class="brand-header" aria-label="Nama Apotik">
         <h1 class="brand-title">
-          <span class="brand-k">K</span><span class="brand-rest">IMIA</span> <span class="brand-k">F</span><span class="brand-rest">ARMA</span>
+          <span class="brand-k">K</span><span class="brand-rest">IMIA</span>
+          <span class="brand-k">F</span><span class="brand-rest">ARMA</span>
         </h1>
         <p class="brand-subtitle">MEKARGALIH</p>
         <div class="brand-divider" aria-hidden="true"></div>
-        <p class="brand-subtitle brand-apotek">APOTEK</p>
+        <p class="brand-apotek">APOTEK</p>
       </section>
 
       <!-- Daftar Kontak & Lokasi -->
@@ -132,7 +114,7 @@
           rel="noopener noreferrer"
         >
           <span class="contact-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
               <circle cx="12" cy="12" r="4.2" />
               <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
@@ -157,7 +139,7 @@
           rel="noopener noreferrer"
         >
           <span class="contact-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
               <path d="M9.5 9.2c.2-.4.5-.4.8-.4h.4c.2 0 .4.1.5.4l.6 1.4c.1.2 0 .5-.1.6l-.4.5c.4.8 1.1 1.5 1.9 1.9l.5-.4c.2-.1.4-.2.6-.1l1.4.6c.3.1.4.3.4.5v.4c0 .3 0 .6-.4.8-.5.3-1.5.4-2.8-.2-1.4-.6-2.8-2-3.4-3.4-.6-1.3-.5-2.3-.2-2.8z" fill="currentColor" stroke="none" />
             </svg>
@@ -179,7 +161,7 @@
           href="mailto:Kfa.cipacing@gmail.com"
         >
           <span class="contact-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
               <polyline points="3.5 6 12 13 20.5 6" />
             </svg>
@@ -203,14 +185,14 @@
           rel="noopener noreferrer"
         >
           <span class="contact-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 21s-6.5-5.8-6.5-11.2a6.5 6.5 0 1 1 13 0C18.5 15.2 12 21 12 21z" />
               <circle cx="12" cy="9.8" r="2.3" />
             </svg>
           </span>
           <span class="contact-text">
             <span class="contact-label">Lokasi</span>
-            <span class="contact-value">JL. RAYA RANCAEKEK DUSUN MUNGGANG RT.001 RW.008 DS. MEKARGALIH, KEC.JATINANGOR, KAB. BANDUNG</span>
+            <span class="contact-value">JL. RAYA RANCAEKEK DUSUN MUNGGANG RT.003 RW.008 DS. MEKARGALIH, KEC.JATINANGOR, KAB. BANDUNG</span>
           </span>
           <span class="contact-arrow" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -219,6 +201,12 @@
           </span>
         </a>
       </nav>
+
+      <!-- Jam Operasional & Salam Penutup sesuai REFERENSI KF 1 -->
+      <div class="info-note">
+        <span class="hours-badge">Buka 07.00 - 22.00</span>
+        <p class="closing-note">Terima Kasih, <strong>Semoga Sehat Selalu!</strong></p>
+      </div>
 
       <!-- Tombol Download Aplikasi -->
       <footer class="app-section">
