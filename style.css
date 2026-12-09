@@ -1,18 +1,17 @@
 :root {
-  /* Palet warna sesuai folder referensi */
-  --bg-cream: #FEF1E9;
-  --surface-card: #FFFFFF;
-  --surface-item: rgba(255, 255, 255, 0.82);
-  --wave-pink: #F094A1;
-  --wave-blue: #6FAFCF;
-  --kf-blue: #0A5496;
-  --kf-blue-soft: #EBF4FA;
-  --kf-orange: #F19100;
-  --text-dark: #1E1B18;
-  --text-muted: #6E625B;
-  --border-soft: rgba(10, 84, 150, 0.12);
-  --shadow-card: 0 16px 40px rgba(108, 72, 54, 0.10);
-  --shadow-item: 0 4px 14px rgba(108, 72, 54, 0.06);
+  /* Palet warna sesuai REFERENSI KF 1 */
+  --bg-light: #F2F2F2;
+  --surface-card: rgba(255, 255, 255, 0.96);
+  --surface-item: rgba(255, 255, 255, 0.92);
+  --kf-navy: #003A76;
+  --kf-navy-hover: #002C5B;
+  --kf-orange: #DD7A16;
+  --kf-navy-soft: rgba(0, 58, 118, 0.08);
+  --text-dark: #1E1E1E;
+  --text-muted: #5F646B;
+  --border-soft: rgba(0, 58, 118, 0.14);
+  --shadow-card: 0 18px 44px rgba(0, 30, 66, 0.12);
+  --shadow-item: 0 4px 14px rgba(0, 30, 66, 0.06);
 }
 
 * {
@@ -27,15 +26,15 @@ html {
 
 body {
   min-height: 100vh;
-  background-color: var(--bg-cream);
+  background-color: var(--bg-light);
   color: var(--text-dark);
-  font-family: "Lora", Georgia, serif;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
   line-height: 1.5;
   position: relative;
   overflow-x: hidden;
 }
 
-/* Latar ornamen gelombang & daun */
+/* Latar gelombang Navy & Oranye + watermark foto apotek halus */
 .bg-decor {
   position: fixed;
   inset: 0;
@@ -44,10 +43,18 @@ body {
   overflow: hidden;
 }
 
+.bg-watermark {
+  position: absolute;
+  inset: 0;
+  background: url("SAMPUL.jpeg") center / cover no-repeat;
+  filter: grayscale(100%);
+  opacity: 0.06;
+}
+
 .wave {
   position: absolute;
   height: 100%;
-  width: clamp(95px, 18vw, 230px);
+  width: clamp(90px, 18vw, 240px);
 }
 
 .wave-left {
@@ -59,22 +66,6 @@ body {
   right: 0;
   bottom: 0;
   height: 82%;
-}
-
-.botanical {
-  position: absolute;
-  width: clamp(85px, 12vw, 130px);
-  opacity: 0.7;
-}
-
-.botanical-top {
-  top: 16px;
-  right: 28px;
-}
-
-.botanical-bottom {
-  bottom: 18px;
-  left: 28px;
 }
 
 /* Pembungkus tengah (mobile-first untuk scan QR) */
@@ -101,46 +92,21 @@ body {
   animation: fadeUp 0.55s ease-out both;
 }
 
-/* Siluet ornamen di latar putih kartu */
-.card-ornaments {
+/* Watermark monokrom lembut di latar kartu seperti REFERENSI KF 1 */
+.card-watermark {
   position: absolute;
   inset: 0;
+  background: url("SAMPUL.jpeg") center 60% / cover no-repeat;
+  filter: grayscale(100%);
+  opacity: 0.045;
   pointer-events: none;
   z-index: 0;
-  overflow: hidden;
-}
-
-.card-ornament {
-  position: absolute;
-  height: auto;
-  opacity: 0.34;
-  user-select: none;
-}
-
-.ornament-top-right {
-  top: 225px;
-  right: -28px;
-  width: 220px;
-  transform: rotate(-8deg);
-}
-
-.ornament-mid-left {
-  top: 415px;
-  left: -34px;
-  width: 235px;
-  transform: scaleX(-1) rotate(10deg);
-}
-
-.ornament-bottom-right {
-  bottom: 48px;
-  right: -24px;
-  width: 215px;
-  transform: rotate(12deg);
 }
 
 .cover-section,
 .brand-header,
 .contact-list,
+.info-note,
 .app-section {
   position: relative;
   z-index: 1;
@@ -159,7 +125,6 @@ body {
 
 /* Sampul & Logo */
 .cover-section {
-  position: relative;
   margin-bottom: 54px;
 }
 
@@ -168,8 +133,8 @@ body {
   aspect-ratio: 16 / 10;
   border-radius: 20px;
   overflow: hidden;
-  box-shadow: 0 8px 22px rgba(90, 56, 40, 0.12);
-  background-color: #f6e7de;
+  box-shadow: 0 8px 22px rgba(0, 38, 82, 0.14);
+  background-color: #e8ecf1;
 }
 
 .cover-image {
@@ -189,8 +154,8 @@ body {
   height: 96px;
   border-radius: 50%;
   background-color: #ffffff;
-  border: 3px solid var(--bg-cream);
-  box-shadow: 0 8px 22px rgba(10, 84, 150, 0.14);
+  border: 3px solid var(--bg-light);
+  box-shadow: 0 8px 22px rgba(0, 58, 118, 0.18);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -204,7 +169,7 @@ body {
   display: block;
 }
 
-/* Judul Apotik */
+/* Judul Apotik sesuai REFERENSI KF 1 */
 .brand-header {
   text-align: center;
   padding: 0 8px;
@@ -213,16 +178,16 @@ body {
 
 .brand-title {
   font-family: "Cormorant Garamond", Georgia, serif;
-  font-weight: 600;
-  font-size: clamp(1.55rem, 5.8vw, 1.95rem);
-  color: var(--kf-blue);
-  letter-spacing: 0.05em;
+  font-weight: 700;
+  font-size: clamp(1.6rem, 6vw, 2rem);
+  color: var(--kf-navy);
+  letter-spacing: 0.04em;
   line-height: 1.15;
 }
 
 .brand-k {
   font-family: "Great Vibes", "Cormorant Garamond", cursive;
-  font-size: 1.45em;
+  font-size: 1.48em;
   font-weight: 400;
   margin-right: 1px;
   display: inline-block;
@@ -232,23 +197,30 @@ body {
 .brand-subtitle {
   margin-top: 3px;
   font-family: "Cormorant Garamond", Georgia, serif;
-  font-weight: 500;
-  font-size: 0.98rem;
+  font-weight: 600;
+  font-size: 1.02rem;
   letter-spacing: 0.24em;
-  color: var(--kf-blue);
+  color: var(--kf-navy);
   padding-left: 0.24em;
 }
 
-.brand-apotek {
-  margin-top: 16px;
+.brand-divider {
+  width: 110px;
+  height: 2.5px;
+  margin: 12px auto 0;
+  border-radius: 999px;
+  background-color: var(--kf-navy);
 }
 
-.brand-divider {
-  width: 64px;
-  height: 2.5px;
-  margin: 14px auto 0;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--wave-pink), var(--kf-blue), var(--wave-blue));
+.brand-apotek {
+  margin-top: 10px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: 0.92rem;
+  letter-spacing: 0.18em;
+  color: var(--kf-navy);
+  padding-left: 0.18em;
 }
 
 /* Daftar Kontak */
@@ -264,8 +236,6 @@ body {
   gap: 13px;
   padding: 12px 14px;
   background-color: var(--surface-item);
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
   border: 1px solid var(--border-soft);
   border-radius: 16px;
   text-decoration: none;
@@ -276,8 +246,8 @@ body {
 
 .contact-item:hover {
   transform: translateY(-2px);
-  border-color: rgba(10, 84, 150, 0.28);
-  box-shadow: 0 8px 20px rgba(10, 84, 150, 0.10);
+  border-color: var(--kf-orange);
+  box-shadow: 0 8px 20px rgba(0, 58, 118, 0.12);
 }
 
 .contact-item:active {
@@ -289,8 +259,8 @@ body {
   width: 40px;
   height: 40px;
   border-radius: 12px;
-  background-color: var(--kf-blue-soft);
-  color: var(--kf-blue);
+  background-color: var(--kf-navy-soft);
+  color: var(--kf-navy);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -309,18 +279,16 @@ body {
 }
 
 .contact-label {
-  font-family: "Plus Jakarta Sans", sans-serif;
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--text-muted);
 }
 
 .contact-value {
-  font-family: "Lora", Georgia, serif;
-  font-size: 0.95rem;
-  font-weight: 500;
+  font-size: 0.92rem;
+  font-weight: 600;
   color: var(--text-dark);
   overflow-wrap: anywhere;
 }
@@ -329,30 +297,58 @@ body {
   flex-shrink: 0;
   width: 18px;
   height: 18px;
-  color: var(--kf-blue);
-  opacity: 0.55;
-  transition: transform 0.2s ease, opacity 0.2s ease;
+  color: var(--kf-navy);
+  opacity: 0.6;
+  transition: transform 0.2s ease, opacity 0.2s ease, color 0.2s ease;
 }
 
 .contact-item:hover .contact-arrow {
   transform: translateX(2px);
-  opacity: 0.95;
+  opacity: 1;
+  color: var(--kf-orange);
+}
+
+/* Jam Operasional & Salam Penutup */
+.info-note {
+  margin-top: 18px;
+  text-align: center;
+}
+
+.hours-badge {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background-color: var(--kf-orange);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.closing-note {
+  margin-top: 10px;
+  font-size: 0.84rem;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.closing-note strong {
+  color: var(--text-dark);
 }
 
 /* Bagian Download Aplikasi */
 .app-section {
-  margin-top: 22px;
-  padding-top: 18px;
-  border-top: 1px dashed rgba(10, 84, 150, 0.2);
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px dashed rgba(0, 58, 118, 0.22);
   text-align: center;
 }
 
 .app-title {
-  font-family: "Plus Jakarta Sans", sans-serif;
   font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  color: var(--kf-blue);
+  letter-spacing: 0.03em;
+  color: var(--kf-navy);
   margin-bottom: 12px;
 }
 
@@ -369,17 +365,17 @@ body {
   gap: 9px;
   padding: 10px 12px;
   border-radius: 14px;
-  background-color: var(--kf-blue);
+  background-color: var(--kf-navy);
   color: #ffffff;
   text-decoration: none;
-  box-shadow: 0 6px 16px rgba(10, 84, 150, 0.20);
+  box-shadow: 0 6px 16px rgba(0, 58, 118, 0.22);
   transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .store-btn:hover {
-  background-color: #08457c;
+  background-color: var(--kf-navy-hover);
   transform: translateY(-2px);
-  box-shadow: 0 9px 20px rgba(10, 84, 150, 0.26);
+  box-shadow: 0 9px 20px rgba(0, 58, 118, 0.28);
 }
 
 .store-btn:active {
@@ -400,13 +396,11 @@ body {
 }
 
 .store-sub {
-  font-family: "Plus Jakarta Sans", sans-serif;
   font-size: 0.62rem;
   opacity: 0.85;
 }
 
 .store-name {
-  font-family: "Plus Jakarta Sans", sans-serif;
   font-size: 0.86rem;
   font-weight: 600;
 }
@@ -414,12 +408,8 @@ body {
 /* Responsif untuk layar ponsel kecil */
 @media (max-width: 480px) {
   .wave {
-    width: 68px;
-    opacity: 0.75;
-  }
-
-  .botanical {
-    display: none;
+    width: 66px;
+    opacity: 0.8;
   }
 
   .page-wrapper {
